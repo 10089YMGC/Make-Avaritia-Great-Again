@@ -1,0 +1,16 @@
+{
+	"package": "com.ymgc.maga.mixin",
+	"required": false,
+	"refmap": "mixins.maga.refmap.json",
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"MixinItemArmorInfinity",
+		"MixinAbilityHandler",
+		"MixinItemBowInfinity",
+		"MixinEntityHeavenArrow"
+	],
+	"server": [],
+	"client": []
+}
